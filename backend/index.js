@@ -4,7 +4,7 @@ const {connection} = require("./db")
 const Annotation = require("./models/annotationModel.js")
 
 const app = express();
-const port = 3001;
+const port = 5000;
 
 app.use(cors());
 
